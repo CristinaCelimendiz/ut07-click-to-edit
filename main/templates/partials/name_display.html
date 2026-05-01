@@ -2,7 +2,9 @@
     <div><label>First Name</label>: {{ user.first }}</div>
     <div><label>Last Name</label>: {{ user.last }}</div>
     <div><label>Email</label>: {{ user.email }}</div>
-    <button hx-get="{% url 'edit_name' %}" class="btn primary">
-    Click To Edit
+    <div><label>Número de teléfono</label>: {{ user.numero_telefono }}</div>
+
+    <button hx-get="/contact/1/edit/" type="button">
+        Click To Edit
     </button>
 </div>
